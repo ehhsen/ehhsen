@@ -37,14 +37,15 @@ I’m a Computer Science student at Quaid-i-Azam University, Islamabad. I’m in
 
 **Languages & web**
 
-![C](https://img.shields.io/badge/C-171318?style=flat-square&logo=c&logoColor=C77A8D)
 ![C++](https://img.shields.io/badge/C%2B%2B-171318?style=flat-square&logo=cplusplus&logoColor=C77A8D)
-![C#](https://img.shields.io/badge/C%23-171318?style=flat-square&logo=csharp&logoColor=C77A8D)
 ![Python](https://img.shields.io/badge/Python-171318?style=flat-square&logo=python&logoColor=C77A8D)
 ![JavaScript](https://img.shields.io/badge/JavaScript-171318?style=flat-square&logo=javascript&logoColor=C77A8D)
 ![HTML5](https://img.shields.io/badge/HTML5-171318?style=flat-square&logo=html5&logoColor=C77A8D)
 ![CSS3](https://img.shields.io/badge/CSS3-171318?style=flat-square&logo=css3&logoColor=C77A8D)
 ![SQL](https://img.shields.io/badge/SQL-171318?style=flat-square&logo=postgresql&logoColor=C77A8D)
+![Node.js](https://img.shields.io/badge/Node.js-171318?style=flat-square&logo=nodedotjs&logoColor=C77A8D)
+![Express](https://img.shields.io/badge/Express-171318?style=flat-square&logo=express&logoColor=C77A8D)
+![EJS](https://img.shields.io/badge/EJS-171318?style=flat-square&logo=javascript&logoColor=C77A8D)
 
 **Data & machine learning**
 
@@ -52,18 +53,30 @@ I’m a Computer Science student at Quaid-i-Azam University, Islamabad. I’m in
 ![Pandas](https://img.shields.io/badge/Pandas-171318?style=flat-square&logo=pandas&logoColor=C77A8D)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-171318?style=flat-square&logo=matplotlib&logoColor=C77A8D)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-171318?style=flat-square&logo=scikitlearn&logoColor=C77A8D)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-171318?style=flat-square&logo=tensorflow&logoColor=C77A8D)
-![PyTorch](https://img.shields.io/badge/PyTorch-171318?style=flat-square&logo=pytorch&logoColor=C77A8D)
+![Seaborn](https://img.shields.io/badge/Seaborn-171318?style=flat-square&logo=python&logoColor=C77A8D)
 
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-171318?style=flat-square&logo=git&logoColor=C77A8D)
 ![GitHub](https://img.shields.io/badge/GitHub-171318?style=flat-square&logo=github&logoColor=C77A8D)
 ![VS Code](https://img.shields.io/badge/VS%20Code-171318?style=flat-square&logo=visualstudiocode&logoColor=C77A8D)
-![MySQL](https://img.shields.io/badge/MySQL-171318?style=flat-square&logo=mysql&logoColor=C77A8D)
 ![Jupyter](https://img.shields.io/badge/Jupyter-171318?style=flat-square&logo=jupyter&logoColor=C77A8D)
 ![Vercel](https://img.shields.io/badge/Vercel-171318?style=flat-square&logo=vercel&logoColor=C77A8D)
-![Figma](https://img.shields.io/badge/Figma-171318?style=flat-square&logo=figma&logoColor=C77A8D)
+![MongoDB](https://img.shields.io/badge/MongoDB-171318?style=flat-square&logo=mongodb&logoColor=C77A8D)
+![Mongoose](https://img.shields.io/badge/Mongoose-171318?style=flat-square&logo=mongodb&logoColor=C77A8D)
+![Gemini](https://img.shields.io/badge/Gemini-171318?style=flat-square&logo=googlegemini&logoColor=C77A8D)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel%20AI%20SDK-171318?style=flat-square&logo=vercel&logoColor=C77A8D)
+
+## ✦ Skills in Practice
+
+| Area | From my repositories |
+|:---|:---|
+| **Web application development** | Building interactive web apps with JavaScript, Node.js, Express, and EJS; creating responsive interfaces and implementing todo creation, editing, search, and deletion. |
+| **AI application integration** | Connecting Google's Gemini models to a chat experience, shaping assistant behavior, and keeping conversation context in MongoDB. |
+| **Databases** | Using MongoDB and Mongoose for application data, alongside database systems coursework and SQL fundamentals. |
+| **Data analysis & visualization** | Cleaning and exploring datasets with Pandas and NumPy, then presenting findings with Matplotlib and Seaborn in Jupyter notebooks. |
+| **Machine learning** | Building linear regression models from scratch and with scikit-learn, and evaluating results with metrics such as MSE and R². |
+| **C++ & core CS** | Practicing data structures and algorithms, dynamic memory and arrays, image/data processing, and multithreading concepts such as locks and mutexes. |
 
 ## ✦ GitHub Activity
 
