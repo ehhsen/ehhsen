@@ -1,119 +1,100 @@
-<img src="https://komarev.com/ghpvc/?username=ehhsen&label=visitors&color=ff69b4&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/ehhsen?label=Followers&style=flat-square&color=a855f7" />
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ehhsen&label=Profile%20Views&color=a855f7&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/ehhsen?label=Followers&style=for-the-badge&color=7c3aed" alt="GitHub followers" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=12,20,24,30&text=Hey,%20I'm%20Ahsan%20👋&fontColor=ffffff&fontSize=55&animation=fadeIn&desc=CS%20Junior%20%7C%20QAU%20Islamabad%20%7C%20Building%20things%20one%20bug%20at%20a%20time&descSize=18&descAlignY=75&descAlign=50"/>
-
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24,30&text=Ahsan%20Ali&fontColor=ffffff&fontSize=58&animation=fadeIn&desc=Computer%20Science%20Student%20%7C%20QAU%20Islamabad&descSize=20&descAlignY=72&descAlign=50" alt="Ahsan Ali profile banner"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=a855f7&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%40+QAU;Exploring+Databases+%2C+Systems+%26+Software;Curious+by+default+%2C+caffeinated+by+choice+%E2%98%95;Always+learning+%2C+always+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%40+QAU;Building+web+apps+and+learning+daily;JavaScript+%7C+Python+%7C+SQL;Teamwork+turns+ideas+into+projects)](https://git.io/typing-svg)
 
 </div>
 
----
+## About
 
-## 🙋‍♂️ Who am I?
+Computer Science student at Quaid-i-Azam University, Islamabad, focused on web development, software engineering, databases, and applied machine learning. I enjoy turning coursework and ideas into practical projects, collaborating with teams, and learning by shipping.
 
-```python
-ahsan = {
-    "university"  : "Quaid-i-Azam University, Islamabad ",
-    "year"        : " 3rd Year CS",
-    "vibe"        : "curious and sleep-deprived",
-    "goal"        : "loading..."
-}
+```text
+Current focus: JavaScript, web applications, data analysis, and databases
+Community: 28 public repositories and a 28-fork collaborative WAD cheat sheet
+Working style: curious, collaborative, and always improving
 ```
 
----
+## Featured Projects
 
----
+| Project | What it does | Tech |
+| --- | --- | --- |
+| [chat-app](https://github.com/ehhsen/chat-app) | Anime information chatbot with conversation memory and Gemini model selection. | JavaScript, Gemini API |
+| [todo-app](https://github.com/ehhsen/todo-app) | A deployed browser-based task manager for organizing everyday work. | JavaScript |
+| [WADcs324](https://github.com/ehhsen/WADcs324) | Web development coursework and practice work for CS324. | HTML, CSS, JavaScript |
+| [WAD-cheetsheet](https://github.com/ehhsen/WAD-cheetsheet) | A collaborative cheat sheet for Web Application Development Fall 2026. | Markdown, GitHub |
+| [Group7-SC-ProjectFall26](https://github.com/ehhsen/Group7-SC-ProjectFall26) | Team project for a Scholarship Management System. | Software engineering, team collaboration |
+| [Data Visualization for Sales Analysis](https://github.com/ehhsen/Data-Visualization-for-Sales-Analysis-) | Data analysis and visual storytelling for sales insights. | Python, Jupyter, data visualization |
 
-## 🌐 Find Me Here
+<div align="center">
+  <a href="https://chat-app-ehhsens-projects.vercel.app">Live chat app</a>
+  &nbsp;|&nbsp;
+  <a href="https://todo-app-sage-iota-79.vercel.app">Live todo app</a>
+  &nbsp;|&nbsp;
+  <a href="https://wadcs324.vercel.app">Live WAD coursework</a>
+</div>
+
+## Tech Stack
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Data and ML**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Tools and Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ehhsen&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehhsen&theme=tokyonight&hide_border=true&layout=compact" height="165" alt="Top languages"/>
+</div>
+
+<div align="center">
+  <img src="https://nirzak-streak-stats.vercel.app/?user=ehhsen&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</div>
+
+## Connect
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/ehhsxm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ehhsen/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ehhsen/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ehhsxm)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nisar.ahsanali@gmail.com)
 
 </div>
 
----
-
-## 🛠️ Tech I Use
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-
-**Data & ML (exploring 🔬)**
-
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-%2343B02A?style=for-the-badge&logo=selenium&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ehhsen&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehhsen&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" height="165"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer"/>
 </div>
-
-<div align="center">
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=ehhsen&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 💬 Random Dev Wisdom
-
-<div align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2l4Z3I4dmRlYW1xemJvdzZpNGhqM2RnbnFuOXZxYXdzMWt3dGExbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fwbZnTftCXVocKzfxR/giphy.gif" width="260" alt="coding gif"/>
-
-*"It works on my machine."* — me, always
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer"/>
